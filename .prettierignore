@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+dist
+build
+public
+pnpm-lock.yaml
+*.min.js
+*.min.css
+.claude
+.agents
+data/products.json
