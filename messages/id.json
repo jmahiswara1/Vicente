@@ -27,7 +27,21 @@
     "introTitle": "Anggun dalam kesederhanaan",
     "introBody": "Setiap helai dirancang untuk dipakai bertahun-tahun. Kami percaya pakaian yang baik tidak bicara keras, tetapi tetap hadir.",
     "featuredLabel": "Pilihan editor",
-    "featuredCta": "Jelajah seluruh koleksi"
+    "featuredCta": "Jelajah seluruh koleksi",
+    "lookbookLabel": "Lookbook",
+    "lookbookCta": "Lihat koleksi",
+    "materialsLabel": "Bahan",
+    "materialsTitle": "Bersumber dari Nusantara.",
+    "material1Name": "Linen Bali",
+    "material1Origin": "Ubud, Bali",
+    "material1Desc": "Ditenun dalam batch kecil oleh pengrajin lokal. Sejuk, tahan lama, dan semakin lembut setiap kali dicuci.",
+    "material2Name": "Tenun Lombok",
+    "material2Origin": "Lombok, NTB",
+    "material2Desc": "Katun tenun tangan dengan tekstur alami. Setiap helai membawa jejak tangan pembuatnya.",
+    "material3Name": "Sutra Garut",
+    "material3Origin": "Garut, Jawa Barat",
+    "material3Desc": "Ringan dan bercahaya. Bersumber dari pabrik keluarga yang telah beroperasi selama tiga generasi.",
+    "pullQuote": "Dijahit dalam batch kecil di Ubud, untuk dipakai bertahun-tahun."
   },
   "collection": {
     "title": "Koleksi",
@@ -98,8 +112,8 @@
     "errorRequired": "Wajib diisi.",
     "errorPasswordMismatch": "Kata sandi tidak cocok.",
     "demoCredentials": "Akun demo",
-    "demoAdmin": "admin@graceful.test / admin123",
-    "demoUser": "user@graceful.test / user123"
+    "demoAdmin": "admin@vicente.test / admin123",
+    "demoUser": "user@vicente.test / user123"
   },
   "account": {
     "title": "Akun",
@@ -156,9 +170,9 @@
     "studioAddress": "Jalan Raya Ubud No. 8\nUbud, Bali 80571",
     "studioHours": "Senin sampai Sabtu, 10.00 sampai 18.00 WITA",
     "emailLabel": "Email",
-    "emailValue": "halo@gracefultreasure.id",
+    "emailValue": "halo@vicente.id",
     "instagramLabel": "Instagram",
-    "instagramValue": "@gracefultreasure",
+    "instagramValue": "@vicente.studio",
     "formTitle": "Kirim pesan",
     "formName": "Nama",
     "formEmail": "Email",
