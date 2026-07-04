@@ -26,7 +26,7 @@ export function MaterialsSection() {
           </div>
         </div>
 
-        <div className="grid grid-cols-1 gap-px border border-border sm:grid-cols-3">
+        <div className="border-border grid grid-cols-1 gap-px border sm:grid-cols-3">
           {MATERIALS.map((m) => (
             <div key={m.nameKey} className="bg-bg p-8 lg:p-12">
               <p className="label text-muted">{t(m.originKey)}</p>

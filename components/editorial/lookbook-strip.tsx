@@ -30,8 +30,8 @@ export function LookbookStrip() {
   const t = useTranslations('home')
 
   return (
-    <section className="border-border border-y py-section-md overflow-hidden">
-      <div className="mb-12 flex items-end justify-between px-6 md:px-10 mx-auto max-w-[var(--container-content)]">
+    <section className="border-border py-section-md overflow-hidden border-y">
+      <div className="mx-auto mb-12 flex max-w-[var(--container-content)] items-end justify-between px-6 md:px-10">
         <p className="label text-muted">{t('lookbookLabel')}</p>
         <Link
           href={ROUTES.collection}
@@ -41,12 +41,12 @@ export function LookbookStrip() {
         </Link>
       </div>
 
-      <div className="flex gap-4 px-6 md:px-10 mx-auto max-w-[var(--container-content)] overflow-x-auto scrollbar-none pb-2 lg:overflow-visible lg:grid lg:grid-cols-4 lg:gap-6">
+      <div className="mx-auto flex max-w-[var(--container-content)] scrollbar-none gap-4 overflow-x-auto px-6 pb-2 md:px-10 lg:grid lg:grid-cols-4 lg:gap-6 lg:overflow-visible">
         {LOOKBOOK_IMAGES.map((img, idx) => (
           <Link
             key={idx}
             href={ROUTES.collection}
-            className={`group relative flex-shrink-0 w-56 lg:w-auto overflow-hidden bg-surface ${img.aspect}`}
+            className={`group bg-surface relative w-56 flex-shrink-0 overflow-hidden lg:w-auto ${img.aspect}`}
             aria-label={t('lookbookCta')}
           >
             <Image

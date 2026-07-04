@@ -4,8 +4,8 @@ export function PullQuote() {
   const t = useTranslations('home')
 
   return (
-    <section className="border-border border-t py-section-xl">
-      <div className="px-6 md:px-10 mx-auto max-w-[var(--container-content)]">
+    <section className="border-border py-section-xl border-t">
+      <div className="mx-auto max-w-[var(--container-content)] px-6 md:px-10">
         <blockquote
           className="font-display text-fg-strong text-center leading-[1.1]"
           style={{

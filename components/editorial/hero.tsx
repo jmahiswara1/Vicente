@@ -55,10 +55,7 @@ export function Hero() {
               >
                 {t('heroCta')}
               </Link>
-              <span
-                className="label text-[oklch(0.97_0.005_60)]/50"
-                aria-label={tCommon('season')}
-              >
+              <span className="label text-[oklch(0.97_0.005_60)]/50" aria-label={tCommon('season')}>
                 {tCommon('season')}
               </span>
             </div>

@@ -54,3 +54,4 @@ data/products.json
 data/vicente.db
 data/vicente.db-journal
 data/vicente.db-wal
+data/vicente.db-shm

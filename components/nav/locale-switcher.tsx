@@ -30,9 +30,7 @@ export function LocaleSwitcher() {
             aria-current={locale === current ? 'true' : undefined}
             className={cn(
               'transition-opacity hover:opacity-70',
-              locale === current
-                ? 'text-fg-strong underline underline-offset-4'
-                : 'text-muted',
+              locale === current ? 'text-fg-strong underline underline-offset-4' : 'text-muted',
             )}
           >
             {LOCALE_LABELS[locale]}
