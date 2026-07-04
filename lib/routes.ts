@@ -13,11 +13,14 @@ export const ROUTES = {
   register: '/register',
   account: '/account',
   accountOrders: '/account/orders',
+  accountOrderDetail: (id: string) => `/account/orders/${id}`,
   admin: '/admin',
   adminProducts: '/admin/products',
   adminProductNew: '/admin/products/new',
   adminProductEdit: (slug: string) => `/admin/products/${slug}`,
   adminOrders: '/admin/orders',
+  adminOrderDetail: (id: string) => `/admin/orders/${id}`,
+  adminMessages: '/admin/messages',
 } as const
 
 export function localizedHref(locale: Locale, path: string): string {

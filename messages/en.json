@@ -61,6 +61,7 @@
     "care": "Care",
     "related": "You may also like",
     "back": "Back to collection",
+    "shipping": "Shipping",
     "freeShipping": "Free shipping on orders above Rp 1,500,000"
   },
   "cart": {
@@ -89,6 +90,8 @@
     "notes": "Notes",
     "notesPlaceholder": "Special instructions for your order",
     "summary": "Order summary",
+    "subtotal": "Subtotal",
+    "total": "Total",
     "placeOrder": "Place order",
     "successTitle": "Thank you",
     "successBody": "We have received your order. Confirmation has been sent to your email.",
@@ -111,6 +114,7 @@
     "errorInvalid": "Email or password is incorrect.",
     "errorRequired": "Required field.",
     "errorPasswordMismatch": "Passwords do not match.",
+    "errorEmailTaken": "This email is already registered.",
     "demoCredentials": "Demo accounts",
     "demoAdmin": "admin@vicente.test / admin123",
     "demoUser": "user@vicente.test / user123"
@@ -122,13 +126,24 @@
     "noOrders": "No orders yet.",
     "orderDate": "Date",
     "orderTotal": "Total",
-    "orderStatus": "Status"
+    "orderStatus": "Status",
+    "statusPlaced": "Placed",
+    "statusProcessing": "Processing",
+    "statusShipped": "Shipped",
+    "statusDelivered": "Delivered",
+    "orderItems": "Items",
+    "orderShipping": "Shipping details",
+    "saveProfile": "Save changes",
+    "profileSaved": "Profile updated."
   },
   "admin": {
     "title": "Admin",
     "dashboard": "Dashboard",
     "products": "Products",
     "orders": "Orders",
+    "messages": "Messages",
+    "noMessages": "No messages yet.",
+    "markRead": "Mark read",
     "newProduct": "New product",
     "editProduct": "Edit product",
     "stats": {
@@ -147,6 +162,13 @@
       "sizes": "Sizes (comma separated)",
       "images": "Image URLs (one per line)",
       "featured": "Show on home page",
+      "advanced": "Additional details (optional)",
+      "materialsId": "Materials (ID)",
+      "materialsEn": "Materials (EN)",
+      "careId": "Care (ID)",
+      "careEn": "Care (EN)",
+      "shippingId": "Shipping (ID)",
+      "shippingEn": "Shipping (EN)",
       "save": "Save",
       "delete": "Delete",
       "cancel": "Cancel",
@@ -191,6 +213,8 @@
     "sizeGuide": "Size guide",
     "newsletter": "Subscribe to updates",
     "newsletterPlaceholder": "Your email",
-    "newsletterSubmit": "Subscribe"
+    "newsletterSubmit": "Subscribe",
+    "newsletterSuccess": "Subscribed! We will keep you updated.",
+    "newsletterExists": "You are already subscribed."
   }
 }

@@ -61,6 +61,7 @@
     "care": "Perawatan",
     "related": "Mungkin Anda suka",
     "back": "Kembali ke koleksi",
+    "shipping": "Pengiriman",
     "freeShipping": "Pengiriman gratis untuk pesanan di atas Rp 1.500.000"
   },
   "cart": {
@@ -89,6 +90,8 @@
     "notes": "Catatan",
     "notesPlaceholder": "Instruksi khusus untuk pesanan Anda",
     "summary": "Ringkasan pesanan",
+    "subtotal": "Subtotal",
+    "total": "Total",
     "placeOrder": "Buat pesanan",
     "successTitle": "Terima kasih",
     "successBody": "Pesanan Anda telah kami terima. Kami akan mengirim konfirmasi ke email Anda.",
@@ -111,6 +114,7 @@
     "errorInvalid": "Email atau kata sandi salah.",
     "errorRequired": "Wajib diisi.",
     "errorPasswordMismatch": "Kata sandi tidak cocok.",
+    "errorEmailTaken": "Email ini sudah terdaftar.",
     "demoCredentials": "Akun demo",
     "demoAdmin": "admin@vicente.test / admin123",
     "demoUser": "user@vicente.test / user123"
@@ -122,13 +126,24 @@
     "noOrders": "Belum ada pesanan.",
     "orderDate": "Tanggal",
     "orderTotal": "Total",
-    "orderStatus": "Status"
+    "orderStatus": "Status",
+    "statusPlaced": "Dibuat",
+    "statusProcessing": "Diproses",
+    "statusShipped": "Dikirim",
+    "statusDelivered": "Selesai",
+    "orderItems": "Item",
+    "orderShipping": "Detail pengiriman",
+    "saveProfile": "Simpan perubahan",
+    "profileSaved": "Profil diperbarui."
   },
   "admin": {
     "title": "Admin",
     "dashboard": "Dasbor",
     "products": "Produk",
     "orders": "Pesanan",
+    "messages": "Pesan",
+    "noMessages": "Belum ada pesan.",
+    "markRead": "Tandai dibaca",
     "newProduct": "Produk baru",
     "editProduct": "Edit produk",
     "stats": {
@@ -147,6 +162,13 @@
       "sizes": "Ukuran (pisahkan koma)",
       "images": "URL gambar (satu per baris)",
       "featured": "Tampilkan di beranda",
+      "advanced": "Detail tambahan (opsional)",
+      "materialsId": "Bahan (ID)",
+      "materialsEn": "Bahan (EN)",
+      "careId": "Perawatan (ID)",
+      "careEn": "Perawatan (EN)",
+      "shippingId": "Pengiriman (ID)",
+      "shippingEn": "Pengiriman (EN)",
       "save": "Simpan",
       "delete": "Hapus",
       "cancel": "Batal",
@@ -191,6 +213,8 @@
     "sizeGuide": "Panduan ukuran",
     "newsletter": "Berlangganan kabar",
     "newsletterPlaceholder": "Email Anda",
-    "newsletterSubmit": "Berlangganan"
+    "newsletterSubmit": "Berlangganan",
+    "newsletterSuccess": "Berlangganan! Kami akan mengirim kabar terbaru.",
+    "newsletterExists": "Anda sudah berlangganan."
   }
 }
