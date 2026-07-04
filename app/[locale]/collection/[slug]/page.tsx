@@ -76,6 +76,28 @@ export default async function ProductDetailPage({ params }: Props) {
                   {product.description[locale]}
                 </p>
               </div>
+              {product.materials ? (
+                <div>
+                  <p className="label text-muted">{t('details')}</p>
+                  <p className="text-fg text-body-md prose-measure mt-3">
+                    {product.materials[locale]}
+                  </p>
+                </div>
+              ) : null}
+              {product.care ? (
+                <div>
+                  <p className="label text-muted">{t('care')}</p>
+                  <p className="text-fg text-body-md prose-measure mt-3">{product.care[locale]}</p>
+                </div>
+              ) : null}
+              {product.shipping ? (
+                <div>
+                  <p className="label text-muted">{t('shipping')}</p>
+                  <p className="text-fg text-body-md prose-measure mt-3">
+                    {product.shipping[locale]}
+                  </p>
+                </div>
+              ) : null}
             </div>
           </div>
         </div>

@@ -44,6 +44,13 @@ function parseProductForm(formData: FormData, defaults?: Partial<Product>): Prod
     .filter(Boolean)
   const featured = formData.get('featured') === 'on'
 
+  const materialsId = String(formData.get('materialsId') ?? '').trim()
+  const materialsEn = String(formData.get('materialsEn') ?? '').trim()
+  const careId = String(formData.get('careId') ?? '').trim()
+  const careEn = String(formData.get('careEn') ?? '').trim()
+  const shippingId = String(formData.get('shippingId') ?? '').trim()
+  const shippingEn = String(formData.get('shippingEn') ?? '').trim()
+
   if (
     !slug ||
     !nameId ||
@@ -64,6 +71,9 @@ function parseProductForm(formData: FormData, defaults?: Partial<Product>): Prod
     sizes,
     images,
     featured,
+    materials: materialsId || materialsEn ? { id: materialsId, en: materialsEn } : undefined,
+    care: careId || careEn ? { id: careId, en: careEn } : undefined,
+    shipping: shippingId || shippingEn ? { id: shippingId, en: shippingEn } : undefined,
     createdAt: defaults?.createdAt ?? new Date().toISOString(),
   }
 }

@@ -88,6 +88,43 @@ export function ProductForm({ product }: Props) {
         required
         rows={6}
       />
+
+      <div className="border-border border-t pt-8">
+        <p className="label text-muted">{t('advanced')}</p>
+      </div>
+      <div className="grid grid-cols-1 gap-8 sm:grid-cols-2">
+        <TextField
+          name="materialsId"
+          label={t('materialsId')}
+          defaultValue={product?.materials?.id}
+          rows={3}
+        />
+        <TextField
+          name="materialsEn"
+          label={t('materialsEn')}
+          defaultValue={product?.materials?.en}
+          rows={3}
+        />
+      </div>
+      <div className="grid grid-cols-1 gap-8 sm:grid-cols-2">
+        <TextField name="careId" label={t('careId')} defaultValue={product?.care?.id} rows={3} />
+        <TextField name="careEn" label={t('careEn')} defaultValue={product?.care?.en} rows={3} />
+      </div>
+      <div className="grid grid-cols-1 gap-8 sm:grid-cols-2">
+        <TextField
+          name="shippingId"
+          label={t('shippingId')}
+          defaultValue={product?.shipping?.id}
+          rows={3}
+        />
+        <TextField
+          name="shippingEn"
+          label={t('shippingEn')}
+          defaultValue={product?.shipping?.en}
+          rows={3}
+        />
+      </div>
+
       <label className="label text-fg-strong inline-flex items-center gap-3">
         <input
           type="checkbox"

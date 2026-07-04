@@ -16,6 +16,18 @@ export const SEED_PRODUCTS: Product[] = [
       'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=1200&q=80',
     ],
     featured: true,
+    materials: {
+      id: 'Sutera Garut, 100% sutera alami. Ditenun di pabrik keluarga di Garut, Jawa Barat.',
+      en: 'Garut silk, 100% natural silk. Woven at a family mill in Garut, West Java.',
+    },
+    care: {
+      id: 'Cuci tangan dengan air dingin. Setrika suhu rendah. Jangan gunakan pemutih.',
+      en: 'Hand wash in cold water. Iron on low heat. Do not bleach.',
+    },
+    shipping: {
+      id: 'Dikirim dalam 2-3 hari kerja. Gratis untuk pesanan di atas Rp 1.500.000.',
+      en: 'Ships within 2-3 business days. Free on orders above Rp 1,500,000.',
+    },
     createdAt: '2026-02-04T08:00:00Z',
   },
   {
@@ -33,6 +45,18 @@ export const SEED_PRODUCTS: Product[] = [
       'https://images.unsplash.com/photo-1591369822096-ffd140ec948f?w=1200&q=80',
     ],
     featured: true,
+    materials: {
+      id: 'Linen Bali, 100% linen. Ditenun dalam batch kecil oleh pengrajin di Ubud.',
+      en: 'Bali linen, 100% linen. Woven in small batches by artisans in Ubud.',
+    },
+    care: {
+      id: 'Cuci mesin air dingin, putaran lembut. Keringkan di tempat teduh. Setrika sedang.',
+      en: 'Machine wash cold, gentle cycle. Line dry in shade. Iron on medium.',
+    },
+    shipping: {
+      id: 'Dikirim dalam 2-3 hari kerja. Gratis untuk pesanan di atas Rp 1.500.000.',
+      en: 'Ships within 2-3 business days. Free on orders above Rp 1,500,000.',
+    },
     createdAt: '2026-02-04T08:00:00Z',
   },
   {
@@ -50,6 +74,18 @@ export const SEED_PRODUCTS: Product[] = [
       'https://images.unsplash.com/photo-1551803091-e20673f15770?w=1200&q=80',
     ],
     featured: true,
+    materials: {
+      id: 'Katun-linen, 55% katun 45% linen. Pinggang elastis tersembunyi.',
+      en: 'Cotton-linen, 55% cotton 45% linen. Hidden elastic waist.',
+    },
+    care: {
+      id: 'Cuci mesin air dingin. Keringkan di tempat teduh. Setrika sedang.',
+      en: 'Machine wash cold. Line dry in shade. Iron on medium.',
+    },
+    shipping: {
+      id: 'Dikirim dalam 2-3 hari kerja. Gratis untuk pesanan di atas Rp 1.500.000.',
+      en: 'Ships within 2-3 business days. Free on orders above Rp 1,500,000.',
+    },
     createdAt: '2026-02-10T08:00:00Z',
   },
   {
@@ -67,6 +103,18 @@ export const SEED_PRODUCTS: Product[] = [
       'https://images.unsplash.com/photo-1548883354-94bcfe321cbb?w=1200&q=80',
     ],
     featured: true,
+    materials: {
+      id: 'Wol-katun, 60% wol 40% katun. Tanpa lapisan, ringan namun hangat.',
+      en: 'Wool-cotton, 60% wool 40% cotton. Unlined, lightweight yet warm.',
+    },
+    care: {
+      id: 'Khusus dry clean. Jangan cuci mesin. Simpan dengan gantung.',
+      en: 'Dry clean only. Do not machine wash. Store hanging.',
+    },
+    shipping: {
+      id: 'Dikirim dalam 3-5 hari kerja. Gratis untuk pesanan di atas Rp 1.500.000.',
+      en: 'Ships within 3-5 business days. Free on orders above Rp 1,500,000.',
+    },
     createdAt: '2026-02-12T08:00:00Z',
   },
   {
