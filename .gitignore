@@ -51,3 +51,6 @@ Thumbs.db
 
 # generated data writeable (admin panel writes here in dev)
 data/products.json
+data/vicente.db
+data/vicente.db-journal
+data/vicente.db-wal

@@ -1,8 +1,44 @@
 import { NextResponse, type NextRequest } from 'next/server'
+import { jwtVerify } from 'jose'
 import createMiddleware from 'next-intl/middleware'
 import { routing } from '@/lib/i18n/routing'
-import { readSession, SESSION_COOKIE } from '@/lib/auth'
 import { LOCALES, DEFAULT_LOCALE } from '@/lib/i18n/config'
+import type { UserRole } from '@/types'
+
+const SESSION_COOKIE = 'vicente-session'
+
+const SECRET = new TextEncoder().encode(
+  process.env.AUTH_SECRET ?? 'dev-only-secret-replace-with-env-AUTH_SECRET',
+)
+
+type MiddlewareSession = {
+  user: { id: string; email: string; name: string; role: UserRole }
+}
+
+async function readSession(token: string | undefined): Promise<MiddlewareSession | null> {
+  if (!token) return null
+  try {
+    const { payload } = await jwtVerify(token, SECRET)
+    if (
+      typeof payload.id !== 'string' ||
+      typeof payload.email !== 'string' ||
+      typeof payload.name !== 'string' ||
+      typeof payload.role !== 'string'
+    ) {
+      return null
+    }
+    return {
+      user: {
+        id: payload.id,
+        email: payload.email,
+        name: payload.name,
+        role: payload.role as UserRole,
+      },
+    }
+  } catch {
+    return null
+  }
+}
 
 const intl = createMiddleware(routing)
 

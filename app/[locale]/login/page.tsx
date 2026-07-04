@@ -1,3 +1,4 @@
+import { Suspense } from 'react'
 import { setRequestLocale, getTranslations } from 'next-intl/server'
 import { notFound } from 'next/navigation'
 import { isLocale } from '@/lib/i18n/config'
@@ -25,7 +26,9 @@ export default async function LoginPage({ params }: Props) {
         <p className="text-muted text-body-md mt-3">{t('loginSubtitle')}</p>
 
         <div className="mt-12">
-          <LoginForm />
+          <Suspense>
+            <LoginForm />
+          </Suspense>
         </div>
       </div>
     </Container>

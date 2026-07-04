@@ -1,7 +1,7 @@
 import { SignJWT, jwtVerify } from 'jose'
 import { cookies } from 'next/headers'
 import type { User, UserRole } from '@/types'
-import { findUserByCredentials, MOCK_USERS } from '@/data/users'
+import { findUserByCredentials as dbFindUser } from '@/lib/db/users.repo'
 
 const SESSION_COOKIE = 'vicente-session'
 const SESSION_MAX_AGE = 60 * 60 * 24 * 7
@@ -79,4 +79,8 @@ export async function clearSession(): Promise<void> {
   })
 }
 
-export { SESSION_COOKIE, findUserByCredentials, MOCK_USERS }
+export { SESSION_COOKIE }
+
+export async function findUserByCredentials(email: string, password: string): Promise<User | null> {
+  return dbFindUser(email, password)
+}
