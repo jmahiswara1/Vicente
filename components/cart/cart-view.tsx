@@ -86,19 +86,28 @@ export function CartView() {
                 </div>
 
                 <div className="flex items-center justify-between">
-                  <div className="border-border flex items-center gap-4 border">
+                  <div
+                    className="border-border flex items-center gap-4 border"
+                    role="group"
+                    aria-label={t('qty')}
+                  >
                     <button
                       type="button"
-                      aria-label="-"
+                      aria-label={`Decrease quantity of ${item.snapshot.name[locale]}`}
                       onClick={() => setQty(item.slug, item.size, item.qty - 1)}
                       className="text-body-md hover:bg-surface px-3 py-2 transition-colors"
                     >
                       −
                     </button>
-                    <span className="text-body-sm w-6 text-center tabular-nums">{item.qty}</span>
+                    <span
+                      className="text-body-sm w-6 text-center tabular-nums"
+                      aria-label={`Quantity: ${item.qty}`}
+                    >
+                      {item.qty}
+                    </span>
                     <button
                       type="button"
-                      aria-label="+"
+                      aria-label={`Increase quantity of ${item.snapshot.name[locale]}`}
                       onClick={() => setQty(item.slug, item.size, item.qty + 1)}
                       className="text-body-md hover:bg-surface px-3 py-2 transition-colors"
                     >
@@ -109,6 +118,7 @@ export function CartView() {
                     type="button"
                     onClick={() => remove(item.slug, item.size)}
                     className="label text-muted hover:text-fg-strong transition-colors"
+                    aria-label={`${t('remove')} ${item.snapshot.name[locale]}`}
                   >
                     {t('remove')}
                   </button>

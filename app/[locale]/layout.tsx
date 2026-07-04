@@ -50,11 +50,26 @@ export default async function LocaleLayout({ children, params }: Props) {
   const messages = await getMessages()
 
   return (
-    <html lang={locale} className={`${fontDisplay.variable} ${fontSans.variable}`} suppressHydrationWarning>
-      <body className="bg-bg text-fg flex min-h-screen flex-col antialiased" suppressHydrationWarning>
+    <html
+      lang={locale}
+      className={`${fontDisplay.variable} ${fontSans.variable}`}
+      suppressHydrationWarning
+    >
+      <body
+        className="bg-bg text-fg flex min-h-screen flex-col antialiased"
+        suppressHydrationWarning
+      >
+        <a
+          href="#main-content"
+          className="focus:bg-fg-strong focus:text-bg focus:text-body-sm sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:px-4 focus:py-2"
+        >
+          Skip to content
+        </a>
         <NextIntlClientProvider messages={messages}>
           <SiteHeader />
-          <main className="flex-1 pt-16">{children}</main>
+          <main id="main-content" className="flex-1 pt-16">
+            {children}
+          </main>
           <SiteFooter />
         </NextIntlClientProvider>
       </body>

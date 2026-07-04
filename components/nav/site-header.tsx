@@ -5,6 +5,7 @@ import { Container } from '@/components/ui/container'
 import { LocaleSwitcher } from '@/components/nav/locale-switcher'
 import { CartTrigger } from '@/components/cart/cart-trigger'
 import { ScrollHeader } from '@/components/nav/scroll-header'
+import { MobileMenu } from '@/components/nav/mobile-menu'
 import { getSession } from '@/lib/auth'
 
 export async function SiteHeader() {
@@ -31,10 +32,7 @@ export async function SiteHeader() {
           <ul className="label flex items-center gap-8">
             {links.map((link) => (
               <li key={link.href}>
-                <Link
-                  href={link.href}
-                  className="text-fg-strong hover:text-fg transition-colors"
-                >
+                <Link href={link.href} className="text-fg-strong hover:text-fg transition-colors">
                   {t(`nav.${link.key}`)}
                 </Link>
               </li>
@@ -43,23 +41,26 @@ export async function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-6">
-          <LocaleSwitcher />
-          <span className="bg-border h-4 w-px" aria-hidden />
-          {session?.user.role === 'admin' ? (
+          <div className="hidden md:flex md:items-center md:gap-6">
+            <LocaleSwitcher />
+            <span className="bg-border h-4 w-px" aria-hidden />
+            {session?.user.role === 'admin' ? (
+              <Link
+                href={ROUTES.admin}
+                className="label text-fg-strong hover:text-fg transition-colors"
+              >
+                {t('nav.admin')}
+              </Link>
+            ) : null}
             <Link
-              href={ROUTES.admin}
+              href={session ? ROUTES.account : ROUTES.login}
               className="label text-fg-strong hover:text-fg transition-colors"
             >
-              {t('nav.admin')}
+              {session ? t('nav.account') : t('nav.login')}
             </Link>
-          ) : null}
-          <Link
-            href={session ? ROUTES.account : ROUTES.login}
-            className="label text-fg-strong hover:text-fg transition-colors"
-          >
-            {session ? t('nav.account') : t('nav.login')}
-          </Link>
+          </div>
           <CartTrigger />
+          <MobileMenu user={session?.user} />
         </div>
       </Container>
     </ScrollHeader>
