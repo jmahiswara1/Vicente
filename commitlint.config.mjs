@@ -1,22 +1,23 @@
 /**
  * Commitlint config.
- * Format: [type] short description
- * Example: [feat] add product detail page
+ * Format: [Type] short description
+ * Example: [Feat] add product detail page
  *
- * Allowed types: feat, fix, refactor, style, docs, test, chore, perf, build, ci, revert
+ * Allowed types: Feat, Fix, Hotfix, Refactor, Style, Docs, Test, Chore, Perf, DB, CI, Revert
  */
 
 const ALLOWED_TYPES = [
   'Feat',
   'Fix',
+  'Hotfix',
   'Refactor',
   'Style',
   'Docs',
   'Test',
   'Chore',
   'Perf',
-  'Build',
-  'Ci',
+  'DB',
+  'CI',
   'Revert',
 ]
 
@@ -46,7 +47,7 @@ const config = {
           if (!HEADER_PATTERN.test(header)) {
             return [
               false,
-              `header must match "[type] short description". Allowed types: ${ALLOWED_TYPES.join(', ')}`,
+              `header must match "[Type] short description". Allowed types: ${ALLOWED_TYPES.join(', ')}`,
             ]
           }
           return [true]
