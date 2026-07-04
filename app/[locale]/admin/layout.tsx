@@ -27,6 +27,7 @@ export default async function AdminLayout({ children, params }: Props) {
     { href: ROUTES.admin, key: 'dashboard' as const },
     { href: ROUTES.adminProducts, key: 'products' as const },
     { href: ROUTES.adminOrders, key: 'orders' as const },
+    { href: ROUTES.adminMessages, key: 'messages' as const },
   ]
 
   return (

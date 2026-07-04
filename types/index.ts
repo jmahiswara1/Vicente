@@ -12,6 +12,9 @@ export type Product = {
   sizes: string[]
   images: string[]
   featured: boolean
+  materials?: LocalizedString
+  care?: LocalizedString
+  shipping?: LocalizedString
   createdAt: string
 }
 
@@ -50,4 +53,13 @@ export type Order = {
     notes?: string
   }
   status: 'placed' | 'processing' | 'shipped' | 'delivered'
+}
+
+export type ContactMessage = {
+  id: string
+  createdAt: string
+  name: string
+  email: string
+  message: string
+  read: boolean
 }

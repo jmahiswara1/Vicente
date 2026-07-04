@@ -3,6 +3,7 @@ import { Link } from '@/lib/i18n/navigation'
 import { ROUTES } from '@/lib/routes'
 import { Container } from '@/components/ui/container'
 import { SITE } from '@/lib/constants'
+import { NewsletterForm } from '@/components/nav/newsletter-form'
 
 export async function SiteFooter() {
   const t = await getTranslations()
@@ -59,24 +60,9 @@ export async function SiteFooter() {
 
           <div className="md:col-span-3">
             <p className="label text-muted">{t('footer.newsletter')}</p>
-            <form className="mt-6 flex flex-col gap-3" action="#" method="post">
-              <label htmlFor="newsletter-email" className="sr-only">
-                {t('footer.newsletterPlaceholder')}
-              </label>
-              <input
-                id="newsletter-email"
-                name="email"
-                type="email"
-                placeholder={t('footer.newsletterPlaceholder')}
-                className="border-border focus:border-fg-strong placeholder:text-muted text-body-md border-b bg-transparent py-2 transition-colors outline-none"
-              />
-              <button
-                type="submit"
-                className="label text-fg-strong border-fg-strong hover:bg-fg-strong hover:text-bg self-start border-b py-1 transition-colors"
-              >
-                {t('footer.newsletterSubmit')}
-              </button>
-            </form>
+            <div className="mt-6">
+              <NewsletterForm />
+            </div>
           </div>
         </div>
 
